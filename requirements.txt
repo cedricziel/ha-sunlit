@@ -1,5 +1,5 @@
 # Home Assistant Core
-colorlog==6.11.0
+colorlog==6.12.0
 homeassistant==2026.12.2
 pip>=26.1.2
 xmltodict>=1.1.1
