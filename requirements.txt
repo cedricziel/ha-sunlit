@@ -1,7 +1,7 @@
 # Home Assistant Core
 colorlog==6.11.0
 homeassistant==2026.12.3
-pip>=26.1.2
+pip>=26.3.1
 xmltodict>=1.1.1
 charset_normalizer>=3.4.9
 pycountry>=26.2.16
