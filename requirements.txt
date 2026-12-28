@@ -3,6 +3,6 @@ colorlog==6.11.0
 homeassistant==2026.12.3
 pip>=26.1.2
 xmltodict>=1.1.1
-charset_normalizer>=3.4.9
+charset_normalizer>=3.5.3
 pycountry>=26.2.16
 aiohttp>=3.14.5
